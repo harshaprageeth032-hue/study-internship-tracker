@@ -1,0 +1,34 @@
+{
+  "internships": [
+    {
+      "id": 1,
+      "company": "Google Summer of Code (OWASP)",
+      "role": "AI Security Contributor",
+      "deadline": "2027-04-02",
+      "status": "Saved"
+    },
+    {
+      "id": 2,
+      "company": "Linux Foundation (LFX)",
+      "role": "Cloud Native Security Mentee",
+      "deadline": "2027-02-15",
+      "status": "Applied"
+    }
+  ],
+  "tasks": [
+    {
+      "id": 1,
+      "module": "PUSL2098",
+      "task": "Review Least Squares & Normal Equations",
+      "priority": "High",
+      "done": false
+    },
+    {
+      "id": 2,
+      "module": "Next.js",
+      "task": "Build Cyber-Themed Tracker UI",
+      "priority": "High",
+      "done": true
+    }
+  ]
+}
